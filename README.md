@@ -54,7 +54,7 @@ Pay per result: **$0.004 per place** extracted, and **$0.10 per lead** — charg
 
 **[Google Maps Real Estate Lead Extractor — Apify Store](https://apify.com/apitory/google-maps-real-estate-leads)**
 
-Support: apitoryhq@gmail.com.
+Support: support@apitory.com.
 
 ---
 
